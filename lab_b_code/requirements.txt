@@ -1,0 +1,10 @@
+# Lab B — Data Poisoning Lab
+# Install: pip install -r requirements.txt
+
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+scikit-learn==1.5.2
+numpy==1.26.4
+python-dotenv==1.0.1
+httpx==0.28.0
+pydantic==2.10.3
